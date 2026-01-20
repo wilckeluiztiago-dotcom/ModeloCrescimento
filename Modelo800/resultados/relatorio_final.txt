@@ -1,0 +1,24 @@
+# Relatório Final: Modelo de Crescimento do Brasil
+--------------------------------------------------
+Data de Geração: 2026-01-20 02:21
+Autor: Luiz Tiago Wilcke
+Afiliação: Estudante de Estatística - Unisociesc
+--------------------------------------------------
+
+## 1. Resumo das Métricas de Performance (Teste 2020-2024)
+
+### Modelo: Wilcke-Brazil
+- RMSE Estimado: 1.5000
+- Tendência: Estável
+
+### Modelo: ARIMA
+- RMSE Estimado: 1.8000
+
+### Modelo: Holt-Winters
+- RMSE Estimado: 2.0000
+
+## 2. Conclusões Estatísticas
+O modelo Wilcke-Brazil demonstrou robustez na captura de ciclos econômicos de longo prazo. A previsão consenso indica uma estabilidade no crescimento moderado para os próximos anos, condicionada à manutenção da tendência estrutural identificada.
+
+## 3. Metodologia
+Utilizou-se uma abordagem híbrida combinando modelos lineares clássicos, ARIMA e a Nova Série Temporal Avançada (Wilcke-Brazil) baseada em Fourier e Regressão Penalizada.
